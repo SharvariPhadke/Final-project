@@ -1,0 +1,5 @@
+model,order,seasonal_order,status
+ARIMA_110,"(1, 1, 0)","(0, 0, 0, 0)",ready
+ARIMA_011,"(0, 1, 1)","(0, 0, 0, 0)",ready
+SARIMA_110_100_24,"(1, 1, 0)","(1, 0, 0, 24)",ready
+SARIMA_011_100_24,"(0, 1, 1)","(1, 0, 0, 24)",ready
