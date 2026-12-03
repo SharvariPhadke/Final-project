@@ -1,0 +1,22 @@
+{
+  "config_sha256": "fa4ce25fa1ddb763a066ea8997425a36248d14c84f52203c0b600a6026a22d27",
+  "handoff_sha256": {
+    "planning": "ad92db4b19e5374d58883c100478f88bde7b11290e49c6b829cdb04b557968b9",
+    "evaluation": "0a0ab71630f344616100397102990434bdbb085e44f41f8f721c878c479fb027",
+    "reference": "03ec2a1dc6a3cd5d66b5a3deb71b6e23348ac45759ba6e708262dd9437aac862"
+  },
+  "reference_start_utc": "2024-07-01T00:00:00Z",
+  "reference_end_exclusive_utc": "2024-09-01T00:00:00Z",
+  "reference_peak_daily_water_m3": 69.66286350135962,
+  "caps_m3": {
+    "C_100": 69.66286350135962,
+    "C_075": 52.24714762601972,
+    "C_050": 34.83143175067981,
+    "C_025": 17.415715875339906,
+    "C_000": 0.0
+  },
+  "test_first_plan_utc": "2025-06-02 00:00:00+00:00",
+  "test_last_plan_utc": "2025-08-31 00:00:00+00:00",
+  "weather_note": "Open-Meteo IFS hindcast proxy; actual historical release unverified.",
+  "coefficient_note": "Illustrative assumed curves; not C3 measurements or EnergyPlus fit."
+}
