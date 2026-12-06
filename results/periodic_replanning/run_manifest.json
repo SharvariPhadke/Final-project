@@ -1,0 +1,39 @@
+{
+  "input_sha256": {
+    "energy": "816758673d0cbc78ee587109078cb40157c81779454df80ccbcea08aeaeb9491",
+    "planning": "ad92db4b19e5374d58883c100478f88bde7b11290e49c6b829cdb04b557968b9",
+    "evaluation": "0a0ab71630f344616100397102990434bdbb085e44f41f8f721c878c479fb027",
+    "original_forecasts": "7b09e9bfad10d35005b43dbd8383d87ab8cfcc0f67e666e389813fa756f33392",
+    "caps": "375c019648344f2fcfebec34bb3326f89a3c314a14709d683f4ba21b7d06a487",
+    "schedules": "9188e4a6489be74f44b2078c27cef9a04e212b98cc858303376e4f669c41b730",
+    "daily": "71b3d5adb16c1086543cc7fce17e6f5ce60da9418b9a19e972976c3f468d81fd",
+    "config": "fa4ce25fa1ddb763a066ea8997425a36248d14c84f52203c0b600a6026a22d27"
+  },
+  "policies_hours": [
+    1,
+    3,
+    6,
+    12,
+    24
+  ],
+  "scenarios": [
+    "A_fixed",
+    "B_min_cost",
+    "C_000",
+    "C_025",
+    "C_050",
+    "C_075",
+    "C_100"
+  ],
+  "weather": "Original day-ahead forecast held fixed throughout the day; hindcast proxy.",
+  "observation_cutoff": "Strictly earlier timestamps; zero reporting delay assumed.",
+  "recourse": "Scheduled replan only; no unmodeled between-update emergency dispatch.",
+  "sensitivity": "base",
+  "reference_caps": {
+    "C_100": 69.66286350135962,
+    "C_075": 52.24714762601972,
+    "C_050": 34.83143175067981,
+    "C_025": 17.415715875339906,
+    "C_000": 0.0
+  }
+}

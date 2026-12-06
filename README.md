@@ -5,10 +5,9 @@
 Run from the project root using a Jupyter kernel.
 
 1. **`data.ipynb` — first pass:** Run from the start through **Align weather with electrical observations**. Stop before **Weather forecast archive**.
-2. **`forecasting.ipynb`:** Run all cells to create validation results and test load forecasts.
-3. **`data.ipynb` — second pass:** Resume at **Weather forecast archive**. Run the remaining cells to prepare weather and demand inputs. Keep the original data notebook kernel active, or rerun its first pass.
-4. **`cooling_inputs.ipynb`:** Run all cells to create cooling coefficients, assumptions, and optimization inputs.
-5. **`optimization.ipynb`:** Run all cells to calibrate caps, optimize, replay, and summarize results.
+2. **`forecasting.ipynb`:** Run all cells to create validation results and test load forecasts. 
+3. **`cooling_inputs.ipynb`:** Run all cells to create cooling coefficients, assumptions, and optimization inputs.
+4. **`optimization.ipynb`:** Run all cells to calibrate caps, optimize, replay, and summarize results.
 
 The first pass of `data.ipynb` reads the C3 workbook and ERA5 JSON from `data/raw/`. Forecast archive download requires internet access. Optimization requires `gurobipy` and a valid Gurobi license.
 
